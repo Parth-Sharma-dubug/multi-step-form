@@ -1,0 +1,96 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.pickchoose-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    width: 120%;
+    margin-top: -10%;
+}
+.pickchoose-container .div1{
+    margin-bottom: 20px;
+}
+.pickchoose-container .div1 h1{
+    color: darkblue;
+    margin-bottom: 5px;
+}
+.pickchoose-container .div1 p{
+    color: gray;
+}
+.pickchoose-container .div21,.pickchoose-container .div22,.pickchoose-container .div23{
+    display: flex;
+    flex-direction: row;
+    justify-content: baseline;
+    align-items: center;
+}
+.pickchoose-container .div21 input[type="checkbox"],.pickchoose-container .div22 input[type="checkbox"],.pickchoose-container .div23 input[type="checkbox"]{
+    margin: 20px;
+}
+.pickchoose-container .div21 div,.pickchoose-container .div22 div,.pickchoose-container .div23 div{
+ margin-left: 30px;
+}
+.pickchoose-container .div21 h3,.pickchoose-container .div22 h3,.pickchoose-container .div23 h3{
+    position: absolute;
+    right: 27%;
+    color: rgb(128, 58, 164);
+}
+.pickchoose-container .div21 h4,.pickchoose-container .div22 h4,.pickchoose-container .div23 h4{
+    color: darkblue;
+}
+.pickchoose-container .div21 p,.pickchoose-container .div22 p,.pickchoose-container .div23 p{
+    color: gray;
+}
+.pickchoose-container .div3{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 45%;
+    width: 107%;
+}
+.pickchoose-container .div3 button{
+    height: 40px;
+    width: 90px;
+    background-color: darkblue;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    margin-left: 10px;
+}
+
+.pickchoose-container input[type="checkbox"]{
+    width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.pickchoose-container input[type="checkbox"] {
+    padding-left: 25px;
+  }
+  
+.pickchoose-container  input[type="checkbox"]::before {
+    content: "";
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    border: 2px solid navy; 
+    background-color: #fff; 
+  }
+  
+.pickchoose-container input[type="checkbox"]:checked::before {
+    content: "\2714"; 
+    text-align: center;
+    line-height: 18px;
+    color: red; 
+  }
+
+
+  
+  
+
+
